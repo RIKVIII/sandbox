@@ -21,6 +21,11 @@ while True:
     if msg.lower() == "exit":
         break
 
+    if msg.lower() == "":
+        print ("Connesione chiusa")
+        break
+
+
     # --- FASE 2: il server TRASMETTE (tocca al server) ---
     risposta = input(">> ").strip()
     conn.sendall(risposta.encode())
